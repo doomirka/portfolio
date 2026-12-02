@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Оплата картой (демо): подписка на закрытый канал</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f1efea;--card:#fbfaf7;--ink:#1d1f22;--mut:#64605a;--line:#d9d4ca;--ok:#2f6b4f;--warn:#9a3d1c;--warnbg:#f6e7dc}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh}
+.wrap{max-width:440px;margin:0 auto;padding:20px 16px 40px}
+.demo{background:var(--warnbg);border:1px solid #e2c4ae;color:var(--warn);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.demo b{display:block;font-size:20px;line-height:1.25;margin-bottom:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(30,25,15,.06)}
+.shop{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}
+.shop .sub{color:var(--mut);font-size:14px}
+.sum{font-size:28px;font-weight:700;white-space:nowrap}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+.f{width:100%;font:inherit;font-size:17px;letter-spacing:.04em;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#f3f1ec;color:#6f6a62}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hint{font-size:13px;color:var(--mut);margin-top:8px}
+button,.btn{display:block;width:100%;margin-top:18px;padding:14px;border:0;border-radius:12px;background:var(--ok);color:#fbfaf7;font:inherit;font-size:17px;font-weight:600;text-align:center;text-decoration:none;cursor:pointer}
+button:hover,.btn:hover{background:#265a42}
+button:disabled{opacity:.6;cursor:wait}
+.done{display:none;text-align:center}
+.done h2{font-size:22px;margin:6px 0 6px}
+.check{width:56px;height:56px;margin:4px auto 6px;display:block}
+.bad{display:none}
+.foot{font-size:13px;color:var(--mut);margin-top:18px}
+.foot p+p{margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="demo"><b>Демо: деньги не списываются</b>Это демонстрационная страница оплаты. Настоящую карту вводить некуда: поля заполнены образцом.</div>
+
+  <div class="box" id="pay">
+    <div class="shop"><div>Подписка на закрытый канал<br><span class="sub">30 дней · демо-бот</span></div><div class="sum"><span id="sum">299</span>&nbsp;₽</div></div>
+    <label for="n">Номер карты</label>
+    <input class="f" id="n" value="0000 0000 0000 0000" readonly tabindex="-1" autocomplete="off" aria-readonly="true">
+    <div class="row">
+      <div><label for="e">Срок</label><input class="f" id="e" value="12/30" readonly tabindex="-1" autocomplete="off"></div>
+      <div><label for="c">CVC</label><input class="f" id="c" value="000" readonly tabindex="-1" autocomplete="off"></div>
+    </div>
+    <p class="hint">Образец. Страница ничего не отправляет и не сохраняет.</p>
+    <button id="go" type="button">Оплатить <span id="sum2">299</span>&nbsp;₽ (демо)</button>
+  </div>
+
+  <div class="box done" id="done">
+    <svg class="check" viewBox="0 0 56 56" fill="none" stroke="#2f6b4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="28" cy="28" r="25"/><path d="M17 29l8 8 15-17"/></svg>
+    <h2>Оплата прошла (демо)</h2>
+    <p>Деньги не списаны. Вернитесь в бота, он пришлёт личную ссылку в канал.</p>
+    <a class="btn" id="back" href="https://t.me/dp_subscribe_demo_bot">Вернуться в бота</a>
+  </div>
+
+  <div class="box bad" id="bad">
+    <h2 style="font-size:20px;margin-bottom:6px">Ссылка оплаты устарела</h2>
+    <p>Откройте бота и нажмите «Оплатить картой» ещё раз.</p>
+    <a class="btn" href="https://t.me/dp_subscribe_demo_bot">Открыть бота</a>
+  </div>
+
+  <div class="foot">
+    <p>В настоящем боте сайт владельца канала отправляет на платёжную страницу ЮKassa или Robokassa. Доступ бот выдаёт, когда платёжная система сама сообщит его серверу об оплате.</p>
+    <p>Оплатить можно и звёздами Telegram прямо в боте: это обязательный второй вариант.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var BOT = "https://t.me/dp_subscribe_demo_bot";
+  var q = new URLSearchParams(location.search);
+  var key = q.get("o") || "";
+  var price = (q.get("p") || "").replace(/\D/g, "").slice(0, 7) || "299";
+  document.getElementById("sum").textContent = price;
+  document.getElementById("sum2").textContent = price;
+  if (!/^[A-Za-z0-9_-]{8,59}$/.test(key)) {
+    document.getElementById("pay").style.display = "none";
+    document.getElementById("bad").style.display = "block";
+    return;
+  }
+  var back = BOT + "?start=paid_" + key;
+  document.getElementById("back").href = back;
+  document.getElementById("go").addEventListener("click", function () {
+    var b = this;
+    b.disabled = true;
+    b.textContent = "Проводим оплату (демо)…";
+    setTimeout(function () {
+      document.getElementById("pay").style.display = "none";
+      document.getElementById("done").style.display = "block";
+      setTimeout(function () { location.href = back; }, 1500);
+    }, 900);
+  });
+})();
+</script>
+</body>
+</html>
