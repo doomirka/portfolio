@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Студия «Пудра и шёлк» — маникюр и педикюр в студии на одно кресло — демо-лендинг</title>
+<title>Студия «Пудра и шёлк»: маникюр и педикюр в студии на одно кресло (демо-лендинг)</title>
 <meta name="description" content="Демонстрационный лендинг: частный мастер маникюра и педикюра, студия на одно кресло. Услуги, цены, запись онлайн.">
 <style>
-:root{--bg:#fbf7f3;--milk:#fffdfb;--pink:#f3dfdc;--rose:#c98f8a;--rose-d:#a86d68;--beige:#e9dccd;--sand:#cdb8a3;--ink:#3d3230;--mute:#7c6c68;--line:#e8d9d3;--r:22px}
+:root{--bg:#fbf7f3;--milk:#fffdfb;--pink:#f3dfdc;--rose:#c98f8a;--rose-d:#a86d68;--beige:#e9dccd;--sand:#cdb8a3;--ink:#3d3230;--mute:#7c6c68;--line:#e8d9d3;--rose-p:#dcaaa3;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
@@ -29,13 +29,13 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .btn:hover{background:var(--rose-d);transform:translateY(-1px)}
 .btn.sm{padding:9px 18px;font-size:.88rem}
 .btn.ghost{background:transparent;color:var(--rose-d);border:1px solid var(--rose);box-shadow:none}
-.hero{padding:56px 0 64px;background:radial-gradient(ellipse at 85% 10%,var(--pink) 0,transparent 55%),radial-gradient(ellipse at 0 100%,var(--beige) 0,transparent 50%),var(--milk)}
+.hero{padding:56px 0 64px;background:var(--milk);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;gap:40px;align-items:center}
 .hero h1{font-size:clamp(2.1rem,9vw,3.4rem);margin-bottom:18px}
 .hero p{color:var(--mute);font-size:1.07rem;margin-bottom:28px;max-width:470px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;font-size:.88rem;color:var(--mute)}
-.facts span::before{content:"✦ ";color:var(--rose)}
+.facts span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--rose);margin-right:9px;vertical-align:middle}
 .art{justify-self:center;width:min(300px,80vw)}
 .art svg{width:100%;height:auto;display:block}
 .svc{display:grid;gap:0;margin-top:32px;border-top:1px solid var(--line)}
@@ -46,7 +46,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .note{font-size:.85rem;color:var(--mute);margin-top:16px}
 .soft{background:var(--milk);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .about{display:grid;gap:36px;align-items:center}
-.portrait{aspect-ratio:4/5;max-width:340px;width:100%;border-radius:200px 200px var(--r) var(--r);background:linear-gradient(160deg,var(--pink),var(--beige) 70%,var(--sand));position:relative;justify-self:center;overflow:hidden}
+.portrait{aspect-ratio:4/5;max-width:340px;width:100%;border-radius:200px 200px var(--r) var(--r);background:var(--pink);position:relative;justify-self:center;overflow:hidden}
 .portrait svg{position:absolute;inset:0;width:100%;height:100%}
 .about ul{list-style:none;margin-top:20px;display:grid;gap:10px}
 .about li{padding-left:28px;position:relative}
@@ -57,17 +57,18 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .step::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:20px;width:32px;height:32px;border-radius:50%;border:1px solid var(--rose);color:var(--rose-d);font:1rem/30px Georgia,serif;text-align:center}
 .step h3{font-size:1.08rem;margin-bottom:4px}
 .step p{font-size:.92rem;color:var(--mute)}
-.steril{margin-top:40px;background:linear-gradient(135deg,var(--pink),var(--beige));border-radius:var(--r);padding:28px 24px}
+.steril{margin-top:40px;background:var(--beige);border-radius:var(--r);padding:28px 24px}
 .steril h3{font-size:1.35rem;margin-bottom:14px}
 .steril ol{list-style:none;display:grid;gap:12px}
 .steril li{display:flex;gap:12px;font-size:.94rem}
 .steril li b{font-weight:600}
-.steril .ic{flex:none;width:30px;height:30px;border-radius:50%;background:var(--milk);display:grid;place-items:center;font-size:.9rem}
+.steril .ic{flex:none;width:32px;height:32px;border-radius:50%;background:var(--milk);display:grid;place-items:center}
 .revs{display:grid;gap:16px;margin-top:28px}
 .rev{background:var(--milk);border:1px solid var(--line);border-radius:var(--r);padding:24px}
 .rev p{font-family:Georgia,serif;font-size:1.02rem;line-height:1.55}
+.rev.big{background:var(--pink);border-color:var(--pink)}
+.rev.big p{font-size:1.3rem;line-height:1.5}
 .rev small{display:block;margin-top:14px;color:var(--mute);font-size:.85rem}
-.stars{color:var(--rose);letter-spacing:2px;margin-bottom:8px;font-size:.9rem}
 .fake{display:inline-block;font-size:.8rem;color:var(--mute);background:var(--beige);border-radius:999px;padding:4px 12px}
 .book{display:grid;gap:32px}
 .info dl{display:grid;gap:14px;margin-top:20px}
@@ -80,17 +81,21 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px var(--pink)}
 textarea{min-height:76px;resize:vertical}
 .chk{display:flex;gap:10px;align-items:flex-start;font-size:.82rem}
+.chk a{color:inherit}
 .chk input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--rose-d)}
 #ok{display:none;background:var(--pink);border-radius:14px;padding:14px 16px;font-size:.92rem}
 footer{padding:36px 0 44px;text-align:center;font-size:.85rem;color:var(--mute);border-top:1px solid var(--line)}
 footer .logo{justify-content:center;margin-bottom:8px}
+footer p+p{margin-top:6px}
+footer a{color:inherit}
 @media(min-width:760px){
 section{padding:88px 0}
 .hero{padding:84px 0 96px}
 .hero .wrap{grid-template-columns:1.2fr .8fr}
 .about{grid-template-columns:.8fr 1.2fr;gap:64px}
 .steps{grid-template-columns:repeat(2,1fr)}
-.revs{grid-template-columns:repeat(3,1fr)}
+.revs{grid-template-columns:1.25fr 1fr;align-items:start}
+.rev.big{grid-row:span 2;padding:36px}
 .book{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
 .svc{grid-template-columns:1fr 1fr;column-gap:48px}
 form{padding:34px}
@@ -99,7 +104,7 @@ form{padding:34px}
 </head>
 <body>
 
-<div class="demo"><b>Демонстрационная работа.</b> Бизнес, название, цены, отзывы и контакты вымышлены — это не сайт реального заказчика.</div>
+<div class="demo"><b>Демонстрационная работа.</b> Бизнес, название, цены, отзывы и контакты вымышлены. Это не сайт реального заказчика.</div>
 
 <header><div class="wrap">
 <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c98f8a" stroke-width="1.3" aria-hidden="true"><path d="M12 3c3 4 3 9 0 18-3-9-3-14 0-18z"/><path d="M12 21C9 15 5 12 3 11c4-1 7 1 9 4M12 21c3-6 7-9 9-10-4-1-7 1-9 4"/></svg><span>Пудра <i>и</i> шёлк</span></div>
@@ -110,35 +115,34 @@ form{padding:34px}
 <section class="hero"><div class="wrap">
 <div>
 <div class="kicker">Студия на одно кресло</div>
-<h1>Маникюр, за которым <em>не стыдно</em> протянуть руку</h1>
-<p>Аккуратная кутикула, ровное покрытие и носка до трёх недель без сколов. В студии только вы и мастер: без очереди, без фена соседки и чужих разговоров над ухом.</p>
+<h1>Маникюр, за&nbsp;которым <em>не&nbsp;стыдно</em> протянуть руку</h1>
+<p>Аккуратная кутикула, ровное покрытие и носка до трёх недель без сколов. В&nbsp;студии только вы и мастер: без очереди, без фена соседки и чужих разговоров над ухом.</p>
 <div class="cta"><a class="btn" href="#book">Выбрать время</a><a class="btn ghost" href="#price">Цены</a></div>
-<div class="facts"><span>Стерильные инструменты из крафт-пакета</span><span>Кофе или чай</span><span>Окна до 21:00</span></div>
+<div class="facts"><span>Стерильные инструменты из крафт-пакета</span><span>Кофе или чай</span><span>Последняя запись в 19:00, в Вс в 15:00</span></div>
 </div>
 <div class="art" aria-hidden="true">
 <svg viewBox="0 0 300 340" fill="none">
-<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfdc"/><stop offset="1" stop-color="#e9dccd"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2aaa3"/><stop offset="1" stop-color="#c98f8a"/></linearGradient></defs>
-<path d="M150 10c80 0 140 60 140 150S230 330 150 330 10 250 10 160 70 10 150 10z" fill="url(#g1)"/>
+<path d="M150 10c80 0 140 60 140 150S230 330 150 330 10 250 10 160 70 10 150 10z" fill="#f3dfdc"/>
 <circle cx="150" cy="170" r="118" stroke="#c98f8a" stroke-width=".8" opacity=".5"/>
-<g transform="translate(150 175)">
-<rect x="-78" y="-70" width="34" height="96" rx="17" fill="url(#g2)" transform="rotate(-14)"/>
-<rect x="-34" y="-96" width="36" height="112" rx="18" fill="url(#g2)" transform="rotate(-4)"/>
-<rect x="12" y="-98" width="36" height="114" rx="18" fill="url(#g2)" transform="rotate(5)"/>
-<rect x="56" y="-76" width="32" height="96" rx="16" fill="url(#g2)" transform="rotate(14)"/>
-<path d="M-62-60c6-6 12-6 14 0M-20-90c6-6 14-6 16 0M24-92c6-6 14-6 16 0M66-64c5-5 11-5 13 0" stroke="#fffdfb" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<g transform="translate(150 185)">
+<rect x="-24" y="-118" width="48" height="82" rx="9" fill="#3d3230"/>
+<rect x="-19" y="-40" width="38" height="22" fill="#e9dccd"/>
+<rect x="-58" y="-20" width="116" height="118" rx="28" fill="#c98f8a"/>
+<path d="M-36 4v62" stroke="#fffdfb" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+<rect x="-30" y="34" width="60" height="30" rx="4" fill="#fffdfb" opacity=".85"/>
+<path d="M-18 49h36" stroke="#a86d68" stroke-width="2"/>
 </g>
-<path d="M58 72l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM238 250l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fffdfb"/>
 </svg>
 </div>
 </div></section>
 
 <section id="price"><div class="wrap">
 <div class="kicker">Услуги и цены</div>
-<h2>Прайс <em>без сюрпризов</em></h2>
-<p class="lead">Итоговую стоимость называю до начала работы. Снятие своего покрытия уже входит в цену.</p>
+<h2>Сколько <em>стоит</em></h2>
+<p class="lead">Итоговую стоимость называю до начала работы. Снятие покрытия, сделанного у&nbsp;меня, уже входит в цену.</p>
 <div class="svc">
 <div class="row"><div><h3>Маникюр без покрытия</h3><p>Комбинированный, форма, уход за кутикулой</p></div><div class="price">от 1 300 ₽</div></div>
-<div class="row"><div><h3>Маникюр + гель-лак</h3><p>Выравнивание базой, однотон, ~2 часа</p></div><div class="price">от 2 600 ₽</div></div>
+<div class="row"><div><h3>Маникюр + гель-лак</h3><p>Выравнивание базой, однотон, ~2&nbsp;часа</p></div><div class="price">от 2 600 ₽</div></div>
 <div class="row"><div><h3>Укрепление гелем</h3><p>Для тонких и ломких ногтей</p></div><div class="price">от 3 000 ₽</div></div>
 <div class="row"><div><h3>Наращивание</h3><p>Гель, длина до второго размера</p></div><div class="price">от 4 000 ₽</div></div>
 <div class="row"><div><h3>Педикюр + гель-лак</h3><p>Пальчики и стопы, аппаратная обработка</p></div><div class="price">от 3 400 ₽</div></div>
@@ -154,11 +158,11 @@ form{padding:34px}
 <div>
 <div class="kicker">О мастере</div>
 <h2>Меня зовут Вера, <em>и это моя студия</em></h2>
-<p class="lead">Я ушла из большого салона, чтобы работать так, как считаю правильным: без спешки по 40 минут на клиента и без компромиссов в стерильности. Небольшая светлая комната, одно кресло, хороший свет и плед, если зябко.</p>
+<p class="lead">Я ушла из большого салона, чтобы работать так, как считаю правильным: без спешки по 40 минут на клиента и с полной стерилизацией инструментов. Небольшая светлая комната, одно кресло, хороший свет и плед, если зябко.</p>
 <ul>
-<li>Подстраиваю форму под ваши пальцы, а не под тренд из ленты.</li>
+<li>Форму подбираю под ваши пальцы: длину, ширину ногтевой пластины, привычки рук.</li>
 <li>Работаю на материалах, у которых есть паспорт и сертификаты.</li>
-<li>Если покрытие отслоится в первые 7 дней — исправлю бесплатно.</li>
+<li>Если покрытие отслоится в первые 7 дней, исправлю бесплатно.</li>
 </ul>
 <div class="sign">Вера</div>
 </div>
@@ -168,18 +172,18 @@ form{padding:34px}
 <div class="kicker">Как проходит визит</div>
 <h2>Два часа, <em>которые только ваши</em></h2>
 <div class="steps">
-<div class="step"><h3>Встречаю и обсуждаем</h3><p>Чай или кофе, смотрим референсы, решаем форму, длину и цвет. Палитра — больше 200 оттенков.</p></div>
-<div class="step"><h3>При вас вскрываю крафт-пакет</h3><p>Металл — после полного цикла стерилизации, пилки и бафы — новые для каждого клиента.</p></div>
+<div class="step"><h3>Встречаю и обсуждаем</h3><p>Чай или кофе, смотрим референсы, решаем форму, длину и цвет. В палитре больше 200 оттенков.</p></div>
+<div class="step"><h3>При вас вскрываю крафт-пакет</h3><p>Пилки и бафы новые для каждого клиента, металл после полного цикла стерилизации.</p></div>
 <div class="step"><h3>Работаю без спешки</h3><p>Обработка, выравнивание, покрытие. Можно молчать и слушать музыку, можно болтать.</p></div>
 <div class="step"><h3>Уходите с готовыми ногтями</h3><p>Масло для кутикулы, рекомендации по уходу и запись на следующий раз через 3–4 недели.</p></div>
 </div>
 <div class="steril">
-<h3>Стерильность — не на словах</h3>
+<h3>Как стерилизуются инструменты</h3>
 <ol>
-<li><span class="ic">💧</span><span><b>Мойка и дезинфекция</b> — инструменты замачиваются в растворе сразу после клиента.</span></li>
-<li><span class="ic">🧪</span><span><b>Ультразвук и сушка</b> — очистка от мельчайших частиц, затем упаковка в крафт-пакеты.</span></li>
-<li><span class="ic">♨️</span><span><b>Сухожар 180 °C</b> — стерилизация с индикатором на каждом пакете: цвет сменился — цикл прошёл.</span></li>
-<li><span class="ic">✂️</span><span><b>Вскрытие при вас</b> — пакет открываю только в начале вашего визита.</span></li>
+<li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a86d68" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c-2.8 4-5.5 7-5.5 10.5a5.5 5.5 0 0 0 11 0c0-3.5-2.7-6.5-5.5-10.5z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><span><b>Мойка и дезинфекция.</b> Инструменты замачиваются в растворе сразу после клиента.</span></li>
+<li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a86d68" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><path d="M8 7.5c1.3-1.3 2.7 1.3 4 0s2.7 1.3 4 0"/><path d="M8 4c1.3-1.3 2.7 1.3 4 0s2.7 1.3 4 0"/></svg></span><span><b>Ультразвук и сушка.</b> Очистка от мельчайших частиц, затем упаковка в крафт-пакеты.</span></li>
+<li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a86d68" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5V5a2 2 0 0 1 4 0v8.5a4 4 0 1 1-4 0z"/><path d="M12 9v7.5"/></svg></span><span><b>Сухожар 180 °C.</b> Стерилизация с индикатором на каждом пакете: если цвет сменился, цикл прошёл.</span></li>
+<li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a86d68" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14v10H5z"/><path d="M5 9l2.5-4h9L19 9"/><path d="M10 13h4"/></svg></span><span><b>Вскрытие при вас.</b> Пакет открываю только в начале вашего визита.</span></li>
 </ol>
 </div>
 </div></section>
@@ -187,11 +191,11 @@ form{padding:34px}
 <section class="soft"><div class="wrap">
 <div class="kicker">Отзывы</div>
 <h2>Что говорят <em>гостьи</em></h2>
-<span class="fake">Отзывы вымышлены — пример оформления блока</span>
+<span class="fake">Отзывы вымышлены: это пример оформления блока</span>
 <div class="revs">
-<div class="rev"><div class="stars">★★★★★</div><p>«Хожу уже полгода. Покрытие стабильно держится три недели, и ни разу ни заусенца. А ещё у Веры удивительно тихо — это мой час отдыха.»</p><small>Алина, руки + гель-лак</small></div>
-<div class="rev"><div class="stars">★★★★★</div><p>«Боялась педикюра после неудачного опыта. Здесь всё вскрыли при мне, объяснили каждый шаг. Ноги как новые, ничего не болело.»</p><small>Марина, педикюр</small></div>
-<div class="rev"><div class="stars">★★★★★</div><p>«Пришла с картинкой из интернета, а Вера предложила форму чуть короче — и оказалась права: на моих пальцах смотрится в разы лучше.»</p><small>Ксения, наращивание</small></div>
+<div class="rev big"><p>«Хожу уже полгода. Покрытие стабильно держится три недели, и ни разу ни заусенца. А ещё у Веры удивительно тихо, это мой час отдыха.»</p><small>Алина, руки + гель-лак</small></div>
+<div class="rev"><p>«Боялась педикюра после неудачного опыта. Здесь всё вскрыли при мне, объяснили каждый шаг. Ноги как новые, ничего не болело.»</p><small>Марина, педикюр</small></div>
+<div class="rev"><p>«Пришла с картинкой из интернета, а Вера предложила форму чуть короче, и оказалась права: на моих пальцах смотрится в разы лучше.»</p><small>Ксения, наращивание</small></div>
 </div>
 </div></section>
 
@@ -199,13 +203,13 @@ form{padding:34px}
 <div class="info">
 <div class="kicker">Запись и контакты</div>
 <h2>Выберите <em>удобное время</em></h2>
-<p class="lead">Оставьте заявку — перезвоню или напишу в течение часа и предложу ближайшие окна.</p>
+<p class="lead">Оставьте заявку, и я перезвоню или напишу в течение часа: предложу ближайшие окна.</p>
 <dl>
 <div><dt>Адрес</dt><dd>ул. Примерная, 12, вход со двора, 2 этаж</dd></div>
-<div><dt>Телефон</dt><dd>+7 (000) 000-00-00</dd></div>
+<div><dt>Телефон</dt><dd><a href="tel:+70000000000" style="color:inherit">+7 (000) 000-00-00</a></dd></div>
 <div><dt>Почта</dt><dd>example@example.com</dd></div>
-<div><dt>Часы работы</dt><dd>Вт–Сб: 10:00–21:00<br>Вс: 11:00–17:00 · Пн — выходной</dd></div>
-<div><dt>Соцсети</dt><dd>ВКонтакте и Telegram — «Пудра и шёлк» (пример)</dd></div>
+<div><dt>Часы работы</dt><dd>Вт–Сб: 10:00–21:00<br>Вс: 11:00–17:00 · Пн: выходной</dd></div>
+<div><dt>Соцсети</dt><dd>ВКонтакте и Telegram: «Пудра и шёлк» (пример)</dd></div>
 </dl>
 </div>
 <form method="post" onsubmit="document.getElementById('ok').style.display='block';this.querySelector('button').textContent='Демо: не отправлено';return false">
@@ -223,7 +227,7 @@ form{padding:34px}
 <option>Пока не знаю, нужна консультация</option>
 </select></label>
 <label>Комментарий<textarea name="comment" placeholder="Удобные дни, идея дизайна"></textarea></label>
-<label class="chk"><input type="checkbox" required><span>Согласна(ен) на обработку персональных данных для связи по заявке</span></label>
+<label class="chk"><input type="checkbox" required><span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. Порядок обработки описан в <a href="privacy.html" target="_blank" rel="noopener">политике</a>.</span></label>
 <button class="btn" type="submit">Отправить заявку</button>
 <div id="ok" role="status">Это демонстрационная страница, заявка не отправляется. На настоящем сайте она придёт владельцу в Telegram за секунды.</div>
 </form>
@@ -233,6 +237,7 @@ form{padding:34px}
 <footer><div class="wrap">
 <div class="logo"><span>Пудра <i>и</i> шёлк</span></div>
 <p>Демонстрационная работа: бизнес, цены, отзывы и контакты вымышлены.</p>
+<p class="legal">ИП Пример П. П., ИНН 000000000000 (реквизиты вымышлены) · <a href="privacy.html">Политика обработки персональных данных</a> · <a href="consent.html">Согласие на обработку</a></p>
 </div></footer>
 
 </body>

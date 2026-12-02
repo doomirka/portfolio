@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>«Прямой угол» — ремонт квартир под ключ и частично — демо-лендинг</title>
-<meta name="description" content="Демонстрационный лендинг: небольшая бригада, ремонт квартир — косметический, капитальный, санузлы. Цены за м² и за работу, бесплатный замер.">
+<title>«Прямой угол»: ремонт квартир под ключ и частично (демо-лендинг)</title>
+<meta name="description" content="Демонстрационный лендинг: небольшая бригада, ремонт квартир: косметический, капитальный, санузлы. Цены за м² и за работу, бесплатный замер.">
 <style>
 :root{--bg:#f3ece0;--paper:#faf6ee;--ink:#22261f;--mute:#5f6158;--line:#d8ccb6;--green:#1f4a3a;--green2:#2c5f4b;--terra:#b65a3a;--terra-l:#ecd5c6}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -17,11 +17,11 @@ a{color:inherit}
 .demo{background:var(--green);color:#efe7d8;font-size:13.5px;text-align:center;padding:9px 16px;line-height:1.45}
 .demo b{color:#f3c9b3;font-weight:600}
 header{border-bottom:1px solid var(--line)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
 .logo{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:19px;text-decoration:none}
 .logo svg{flex:none}
 .top .ph{font-size:14px;color:var(--mute);text-decoration:none;white-space:nowrap}
-.hero{padding:44px 0 40px;display:grid;gap:30px}
+.hero{padding-top:44px;padding-bottom:40px;display:grid;gap:30px}
 .kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
 .hero h1{font-size:34px;margin-bottom:14px}
 .hero p.lead{color:var(--mute);font-size:17px;max-width:34em;margin-bottom:24px}
@@ -61,38 +61,42 @@ tr:last-child td{border-bottom:0}
 .about p{margin-bottom:12px}
 .about .sign{font-family:Georgia,serif;font-style:italic;color:var(--green)}
 .rules{display:grid;gap:10px;margin-top:6px}
-.rules div{border-left:2px solid var(--terra);padding:4px 0 4px 14px;font-size:15px}
+.rules{counter-reset:r}
+.rules div{counter-increment:r;display:grid;grid-template-columns:34px 1fr;border-top:1px solid var(--line);padding:12px 0 0;font-size:15px}
+.rules div:before{content:counter(r);font:20px Georgia,serif;color:var(--terra)}
 .fake{display:inline-block;font-size:13px;background:var(--terra-l);color:#7a3a22;padding:4px 10px;border-radius:2px;margin-bottom:18px}
-.revs{display:grid;gap:16px}
-.rev{background:var(--paper);border:1px solid var(--line);padding:20px}
-.rev p{font-size:15.5px;margin-bottom:12px}
+.revs{border-top:1px solid var(--line)}
+.rev{padding:20px 0;border-bottom:1px solid var(--line)}
+.rev p{font-family:Georgia,serif;font-size:17px;line-height:1.55;margin-bottom:10px}
 .rev footer{font-size:13.5px;color:var(--mute)}
 .rev footer b{color:var(--ink);font-weight:600}
 .contact dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15.5px}
 .contact dt{color:var(--mute)}
-form{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--green);padding:22px}
+form{background:var(--paper);border:1px solid var(--line);padding:22px}
 form h3{font-size:22px;margin-bottom:4px}
 form .sub{margin-bottom:16px;font-size:14.5px}
 label{display:block;font-size:13.5px;color:var(--mute);margin:12px 0 5px}
-input,select,textarea{width:100%;font:16px system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:3px;padding:11px 12px}
+input,select,textarea{width:100%;font:16px system-ui,sans-serif;color:var(--ink);background:#fffdf9;border:1px solid var(--line);border-radius:3px;padding:11px 12px}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:-1px;border-color:var(--green)}
 textarea{min-height:76px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
 .agree{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin:16px 0 18px;color:var(--mute)}
+.agree a{color:inherit}
 .agree input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--green)}
 form .btn{width:100%}
-#ok{display:none;margin-top:16px;padding:14px 16px;background:#e3ece6;border-left:3px solid var(--green);font-size:14.5px}
+#ok{display:none;margin-top:16px;padding:14px 16px;background:#e3ece6;border:1px solid var(--green);font-size:14.5px}
 .foot{border-top:1px solid var(--line);padding:24px 0 34px;font-size:13px;color:var(--mute)}
 .foot p+p{margin-top:6px}
+.foot a{color:inherit}
 @media(min-width:760px){
-.hero{grid-template-columns:1.25fr 1fr;align-items:center;padding:70px 0 60px}
+.hero{grid-template-columns:1.25fr 1fr;align-items:center;padding-top:70px;padding-bottom:60px}
 .hero h1{font-size:46px}
 section{padding:72px 0}
 section h2{font-size:34px}
 .cols{grid-template-columns:1fr 1fr;gap:44px}
-.steps{grid-template-columns:repeat(5,1fr);border-top:0}
-.steps li{grid-template-columns:1fr;border-bottom:0;border-top:2px solid var(--green);padding:14px 14px 0 0}
-.revs{grid-template-columns:repeat(3,1fr)}
+.steps li{grid-template-columns:70px 1fr;padding:18px 0}
+.steps li>div{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:baseline}
+.revcols{display:grid;grid-template-columns:1fr 1.6fr;gap:44px}
 .form-wrap{grid-template-columns:1fr 1.1fr}
 }
 @media(max-width:400px){.btn-ghost{margin:10px 0 0}.hero h1{font-size:30px}th,td{padding:11px 10px}}
@@ -100,24 +104,24 @@ section h2{font-size:34px}
 </head>
 <body>
 
-<div class="demo"><b>Демонстрационная работа.</b> Бизнес, название, цены, отзывы и контакты вымышлены — это не сайт реального заказчика.</div>
+<div class="demo"><b>Демонстрационная работа.</b> Бизнес, название, цены, отзывы и контакты вымышлены. Это не сайт реального заказчика.</div>
 
 <header><div class="wrap top">
- <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" fill="none" stroke="#1f4a3a" stroke-width="2"/><path d="M8 7v15h15" fill="none" stroke="#b65a3a" stroke-width="3"/></svg>Прямой угол</a>
- <a class="ph" href="#zamer">+7 (000) 000-00-00</a>
+ <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><path fill="#1f4a3a" d="M20 0H80A20 20 0 0 1 100 20V80A20 20 0 0 1 80 100H20A20 20 0 0 1 0 80V20A20 20 0 0 1 20 0Z"/><path fill="#faf6ee" d="M22 19H31V72H78V81H22Z"/><path fill="#c8673f" d="M31 54H49V72H31Z"/></svg>Прямой угол</a>
+ <a class="ph" href="tel:+70000000000">+7 (000) 000-00-00</a>
 </div></header>
 
 <main>
 <div class="wrap hero">
  <div>
   <div class="kicker">Ремонт квартир · бригада из 4 человек</div>
-  <h1>Ремонт, после которого не хочется ничего переделывать</h1>
-  <p class="lead">Косметика, капитальный ремонт и санузлы — под ключ или отдельными работами. Смета по пунктам до начала работ, цена в договоре не растёт.</p>
+  <h1>Ремонт, после которого не&nbsp;хочется ничего переделывать</h1>
+  <p class="lead">Косметика, капитальный ремонт и санузлы: под ключ или отдельными работами. Смета по пунктам до начала работ, цена в договоре не растёт.</p>
   <a class="btn" href="#zamer">Вызвать замерщика бесплатно</a><a class="btn btn-ghost" href="#ceny">Цены</a>
   <div class="facts">
    <div><b>0 ₽</b>замер и смета</div>
    <div><b>2 года</b>гарантия по договору</div>
-   <div><b>120+</b>квартир<small>цифра — пример</small></div>
+   <div><b>120+</b>квартир<small>цифра для примера</small></div>
   </div>
  </div>
  <div class="plan" aria-hidden="true">
@@ -128,13 +132,13 @@ section h2{font-size:34px}
    <g fill="#1f4a3a" font-family="Georgia,serif" font-size="12"><text x="38" y="72">Комната</text><text x="38" y="88" font-size="10" fill="#5f6158">18,4 м²</text><text x="210" y="50">Санузел</text><text x="210" y="66" font-size="10" fill="#5f6158">4,2 м²</text><text x="196" y="160">Кухня</text><text x="196" y="176" font-size="10" fill="#5f6158">9,8 м²</text><text x="40" y="182">Прихожая</text></g>
    <g stroke="#5f6158" stroke-width="1"><path d="M10 218h280M10 214v8M290 214v8"/></g>
   </svg>
-  <p>Начинаем с обмерного плана — по нему считаем смету</p>
+  <p>Начинаем с обмерного плана, по нему считаем смету</p>
  </div>
 </div>
 
 <section id="ceny"><div class="wrap">
  <h2>Цены на работы</h2>
- <p class="sub">Цена работ без материалов. Точная сумма — после замера: всё зависит от состояния стен, пола и того, что хочется получить в итоге.</p>
+ <p class="sub">Цена работ без материалов. Точную сумму называем после замера: она зависит от состояния стен, пола и того, что хочется получить в итоге.</p>
  <table>
   <thead><tr><th>Работа</th><th class="p">Цена</th></tr></thead>
   <tbody>
@@ -147,17 +151,17 @@ section h2{font-size:34px}
    <tr><td>Электромонтаж<small>штроба, кабель, подрозетник</small></td><td class="p">от 1 300 ₽/точка</td></tr>
   </tbody>
  </table>
- <p class="note">Материалы закупаем сами по вашему списку или вместе с вами — чеки прикладываем к отчёту.</p>
+ <p class="note">Материалы закупаем сами по вашему списку или вместе с вами. Чеки прикладываем к отчёту.</p>
 </div></section>
 
 <section><div class="wrap">
  <h2>Как идёт ремонт</h2>
- <p class="sub">Пять шагов, и на каждом вы знаете, что происходит и сколько это стоит.</p>
+ <p class="sub">От замера до акта приёмки. Платите только за закрытые этапы.</p>
  <ol class="steps">
   <li><div><b>Замер</b><span>Приезжаем, обмеряем, проверяем стены и проводку. Бесплатно.</span></div></li>
-  <li><div><b>Смета</b><span>Через 2 дня — смета по пунктам: работы, объёмы, материалы.</span></div></li>
+  <li><div><b>Смета</b><span>Через 2 дня присылаем смету по пунктам: работы, объёмы, материалы.</span></div></li>
   <li><div><b>Договор</b><span>Фиксируем цену, сроки и этапы оплаты. Без предоплаты за всё сразу.</span></div></li>
-  <li><div><b>Работы</b><span>Фото-отчёт каждую неделю. Платите за закрытый этап.</span></div></li>
+  <li><div><b>Работы</b><span>Фото-отчёт каждую неделю, прораб на связи.</span></div></li>
   <li><div><b>Приёмка</b><span>Проверяем уровнем и правилом вместе с вами, подписываем акт.</span></div></li>
  </ol>
 </div></section>
@@ -165,40 +169,40 @@ section h2{font-size:34px}
 <section><div class="wrap cols">
  <div>
   <h2>Что входит в смету</h2>
-  <p class="sub">Никаких «а это мы не учли». Смету можно показать знакомому мастеру — там всё прописано.</p>
+  <p class="sub">Смета подробная: её можно показать знакомому мастеру и сверить каждую строку.</p>
  </div>
  <ul class="est">
   <li>Объём каждой работы в м², пог. м или штуках</li>
   <li>Цена за единицу и итог по каждому помещению</li>
   <li>Список черновых материалов с расходом</li>
-  <li>Демонтаж и вывоз мусора — отдельной строкой</li>
+  <li>Демонтаж и вывоз мусора отдельной строкой</li>
   <li>Сроки по этапам и график оплат</li>
-  <li>Что в смету не входит — тоже пишем прямо</li>
+  <li>Что в смету не входит, тоже пишем прямо</li>
  </ul>
 </div></section>
 
 <section class="about"><div class="wrap cols">
  <div>
   <h2>О бригаде</h2>
-  <p>Нас четверо: прораб, плиточник, электрик и отделочник. Работаем одной командой и ведём не больше двух объектов одновременно — поэтому на вашей квартире люди каждый день, а не «на следующей неделе заскочим».</p>
+  <p>Нас четверо: прораб, плиточник, электрик и отделочник. Работаем одной командой и ведём не больше двух объектов одновременно, поэтому на вашей квартире люди работают каждый день.</p>
   <p>Не берёмся за то, что не умеем сделать хорошо. Если в квартире нужен специалист со стороны, например для замены стояков по согласованию с управляющей компанией, честно скажем об этом на замере.</p>
-  <p class="sign">— Андрей, прораб</p>
+  <p class="sign">Андрей, прораб</p>
  </div>
  <div class="rules">
   <div>Убираем за собой каждый день и укрываем то, что не ремонтируем</div>
-  <div>Работаем по тишине: шумные работы — с 9:00 до 19:00, в выходные — тихие</div>
+  <div>Соблюдаем тишину: шумные работы с 9:00 до 19:00 с перерывом 13:00–15:00, в выходные только тихие</div>
   <div>Скрытые работы фотографируем до закрытия: трубы и кабели будет видно</div>
   <div>Гарантия 2 года прописана в договоре, недочёты исправляем за свой счёт</div>
  </div>
 </div></section>
 
-<section><div class="wrap">
- <h2>Отзывы</h2>
- <div class="fake">Отзывы вымышлены — пример оформления блока</div>
+<section><div class="wrap revcols">
+ <div><h2>Отзывы</h2>
+ <div class="fake">Отзывы вымышлены: это пример оформления блока</div></div>
  <div class="revs">
-  <div class="rev"><p>Делали капитальный в двушке 54 м². Смета разошлась с итогом на 6 тысяч — и то потому, что я сама решила добавить подсветку. Каждую пятницу получала фото и короткий отчёт.</p><footer><b>Ольга</b> · капитальный ремонт, 2 месяца</footer></div>
+  <div class="rev"><p>Делали капитальный в двушке 54 м². Смета разошлась с итогом на 6 тысяч, и то потому, что я сама решила добавить подсветку. Каждую пятницу получала фото и короткий отчёт.</p><footer><b>Ольга</b> · капитальный ремонт, 2 месяца</footer></div>
   <div class="rev"><p>Санузел сделали за 16 дней. Плитка легла ровно, швы совпадают, люк под ванной открывается. Отдельно понравилось, что перед закрытием стен прислали фото всех труб.</p><footer><b>Дмитрий</b> · санузел под ключ</footer></div>
-  <div class="rev"><p>Нужно было быстро освежить квартиру перед сдачей: обои, потолки, ламинат. Уложились в 9 дней, мусор вывезли, после себя помыли окна — не ожидал.</p><footer><b>Сергей</b> · косметический ремонт</footer></div>
+  <div class="rev"><p>Нужно было быстро освежить квартиру перед сдачей: обои, потолки, ламинат. Уложились в 9 дней, мусор вывезли, после себя помыли окна. Этого я не ожидал.</p><footer><b>Сергей</b> · косметический ремонт</footer></div>
  </div>
 </div></section>
 
@@ -207,12 +211,12 @@ section h2{font-size:34px}
   <h2>Контакты</h2>
   <p class="sub">Замерщик выезжает в течение 1–2 дней после звонка. Замер и смета ни к чему не обязывают.</p>
   <dl>
-   <dt>Телефон</dt><dd>+7 (000) 000-00-00</dd>
+   <dt>Телефон</dt><dd><a href="tel:+70000000000">+7 (000) 000-00-00</a></dd>
    <dt>Почта</dt><dd>example@example.com</dd>
    <dt>Офис</dt><dd>ул. Примерная, 12</dd>
    <dt>Звонки</dt><dd>Пн–Сб, 9:00–20:00</dd>
    <dt>Замеры</dt><dd>Пн–Вс, по записи</dd>
-   <dt>Мы есть</dt><dd>ВКонтакте и Telegram — «Прямой угол» (пример)</dd>
+   <dt>Соцсети</dt><dd>ВКонтакте и Telegram: «Прямой угол» (пример)</dd>
   </dl>
  </div>
  <form method="post" onsubmit="document.getElementById('ok').style.display='block';this.querySelector('button').textContent='Демо: не отправлено';return false">
@@ -237,7 +241,7 @@ section h2{font-size:34px}
   </div>
   <label for="c">Комментарий</label>
   <textarea id="c" name="comment" placeholder="Новостройка или вторичка, когда хотите начать"></textarea>
-  <label class="agree"><input type="checkbox" required> Согласен на обработку персональных данных для связи по заявке</label>
+  <label class="agree"><input type="checkbox" required><span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. Порядок обработки описан в <a href="privacy.html" target="_blank" rel="noopener">политике</a>.</span></label>
   <button class="btn" type="submit">Записаться на замер</button>
   <div id="ok" role="status">Это демонстрационная страница, заявка не отправляется. На настоящем сайте она придёт владельцу в Telegram за секунды.</div>
  </form>
@@ -245,8 +249,9 @@ section h2{font-size:34px}
 </main>
 
 <footer class="foot"><div class="wrap">
- <p>© «Прямой угол» — ремонт квартир. ул. Примерная, 12 · +7 (000) 000-00-00</p>
+ <p>© «Прямой угол», ремонт квартир. ул. Примерная, 12 · +7 (000) 000-00-00</p>
  <p>Демонстрационная работа: бизнес, название, цены, отзывы и контакты вымышлены.</p>
+ <p>ИП Пример П. П., ИНН 000000000000 (реквизиты вымышлены) · <a href="privacy.html">Политика обработки персональных данных</a> · <a href="consent.html">Согласие на обработку</a></p>
 </div></footer>
 </body>
 </html>
